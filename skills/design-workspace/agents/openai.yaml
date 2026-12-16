@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a Workspace"
+  short_description: "Turn a workflow into folders and AI context guides"
+  default_prompt: "Use $design-workspace to understand my workflow, design the folder structure, and show how a fresh chat resumes a task."
