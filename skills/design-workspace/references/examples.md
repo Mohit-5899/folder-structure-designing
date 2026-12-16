@@ -2,6 +2,11 @@
 
 Use these examples to reason about competing retrieval paths. Adapt the names and depth to the actual brief.
 
+## Automation workflows
+
+- [Instagram campaign approvals](instagram.md) shows how to separate clients, pin an approved video and caption together, and check a scheduled revision after an edit.
+- [WhatsApp order support](whatsapp.md) shows when to keep live cases in an external system and use the workspace for routing rules, handoffs and reply drafts.
+
 ## Repair workshop · the machine changes owners
 
 A technician searches by serial number. A customer may own multiple units, and a machine can return under a different owner. Keep service history under the machine. Keep contact and billing details in the existing restricted customer system. Check the team's access rules before sharing historical reports with a new owner.
